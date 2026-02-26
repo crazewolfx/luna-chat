@@ -1,5 +1,5 @@
 import type { RuntimeMessage } from "../context/types";
-import { logger } from "../logger";
+import { logger } from "../shared/logger";
 
 import {
   CodexAppServerClient,
